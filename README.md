@@ -1,6 +1,6 @@
 # 📊 AtliQ Hardware Sales Dashboard | Tableau
 
-An interactive Tableau dashboard designed to analyze AtliQ Hardware's business performance across revenue, profit, customers, products, and regional markets.
+An interactive Tableau dashboard designed to analyze AtliQ Hardware's revenue, profitability, customer performance, product performance, and regional market trends through dynamic visualizations and interactive filters.
 
 🔗 **Live Dashboard:** [View on Tableau Public](https://public.tableau.com/views/AtliQ_Hardware_Revenue_Profit_Analysis/Dashboard-RevenueAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
